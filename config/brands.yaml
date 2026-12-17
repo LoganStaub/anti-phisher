@@ -1,0 +1,7 @@
+# Brands to protect against lookalike domains.
+# Each entry: a display name and the legitimate domains it owns.
+# Placeholder only: replace with real brands in your own deployment.
+brands:
+  - name: Example Health
+    domains:
+      - example.com

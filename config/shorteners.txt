@@ -1,0 +1,3 @@
+# Known URL-shortener domains, one per line.
+# Lines starting with # are comments. Placeholder: add real shortener domains here.
+short.example.com

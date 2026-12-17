@@ -1,0 +1,8 @@
+# Healthcare-themed lure phrases, grouped by theme.
+# Matching is case-insensitive. Placeholder lists: extend as needed.
+lures:
+  patient_portal: []
+  lab_results: []
+  benefits_enrollment: []
+  hipaa_notice: []
+  prescription: []

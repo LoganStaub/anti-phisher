@@ -1,0 +1,19 @@
+# Scoring weights for each rule_id, and verdict thresholds.
+# Placeholder values: tune once analyzers are implemented.
+#
+# rules:
+#   <rule_id>: <points>
+rules:
+  auth.spf_fail: 0
+  auth.dkim_fail: 0
+  auth.dmarc_fail: 0
+  headers.reply_to_mismatch: 0
+  urls.shortener: 0
+  lookalike.brand_domain: 0
+  attachments.dangerous_type: 0
+  healthcare.lure_phrase: 0
+
+# A total score at or above each threshold gets that verdict.
+thresholds:
+  suspicious: 0
+  malicious: 0
