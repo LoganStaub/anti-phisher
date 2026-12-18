@@ -1,0 +1,33 @@
+From: Example Health Patient Portal <no-reply@examp1e-health.test>
+To: patient@example.com
+Subject: Your lab results are ready - verify your account
+Date: Thu, 17 Dec 2026 09:00:00 +0000
+Message-ID: <lure-0001@examp1e-health.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5510829075344139094=="
+
+--===============5510829075344139094==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Your new lab results are available in the patient portal.
+
+For HIPAA compliance, you must verify your account within 24 hours or access =
+will be suspended:
+https://portal.examp1e-health.test/login?next=3D/lab-results
+
+Example Health Patient Portal
+
+--===============5510829075344139094==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Your new lab results are available in the patient portal.</p><p>For HIPAA =
+compliance, you must verify your account within 24 hours or access will be su=
+spended:</p><p><a href=3D"https://portal.examp1e-health.test/login?next=3D/la=
+b-results">https://portal.example.com/login</a></p><p>Example Health Patient =
+Portal</p>
+
+--===============5510829075344139094==--
